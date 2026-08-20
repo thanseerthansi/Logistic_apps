@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "LogiFlow Driver App",
+    "slug": "logistics-driver-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#090d16"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "LogiFlow needs location access for live GPS tracking during active deliveries.",
+        "NSCameraUsageDescription": "LogiFlow needs camera access to capture proof of delivery photos.",
+        "NSPhotoLibraryUsageDescription": "LogiFlow needs photo library access to upload POD photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#090d16"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "logisticsdriver",
+    "plugins": ["expo-router"]
+  }
+}
